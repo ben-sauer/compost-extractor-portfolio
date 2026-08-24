@@ -1,0 +1,4 @@
+---
+title: "Side profile view of extraction machine"
+image: ../images/side_view.jpg
+---

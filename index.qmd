@@ -1,0 +1,22 @@
+---
+title: "Growing Gains"
+image: images/Group.png
+about:
+    template: trestles
+    links:
+     - icon: envelope-fill  
+       text: Email  
+       href: mailto:besauer@g.hmc.edu   #Put your own Email Here!
+    #  <!-- - icon: linkedin    
+    #    text: LinkedIn    
+    #    href: https://www.linkedin.com/in/joaquin-e-gs/     #Put your own LinkedIn link here! -->
+     - icon: github    
+       text: Github      
+       href: https://github.com/jgonzalezsalgado #Put your own Github link here!
+---
+
+In the spring of 2026, a team of five students from the Claremont Colleges met with local farmer and entrepreneur - [Ty Teissere](https://www.thecompostguy.com/) - for the purpose of engineering an efficient process of processing compost for his compost extraction business. 
+
+With guidance from the ["Introduction to Engineering Design and Manufacturing"](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://catalog.hmc.edu/preview_course_nopop.php%3Fcatoid%3D26%26coid%3D8274&ved=2ahUKEwjGjLrA2rmWAxVHLzQIHaYSLNoQFnoECBkQAQ&usg=AOvVaw3ZOxOXzjWq5IApRdbw9UAt) course, the students created a machine that produces liquid compost extract with minimal user input. The design process involved dozens of models, prototypes, and iterations to eventually create a motorized auger system that moves dry compost through a spraying chamber the separates compost waste from its nutritious microorganisms.
+
+---

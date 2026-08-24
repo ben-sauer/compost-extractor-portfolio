@@ -1,0 +1,4 @@
+---
+title: "Close up while testing motor wiring"
+image: ../images/electronics.png
+---

@@ -1,0 +1,4 @@
+---
+title: "Growing Gains group photo"
+image: ../images/Group.png
+---

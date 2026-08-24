@@ -1,0 +1,4 @@
+---
+title: "View of inside of compost input system"
+image: ../images/funnel_view.jpg
+---

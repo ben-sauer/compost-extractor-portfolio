@@ -1,0 +1,21 @@
+---
+title: "Gallery"
+format:
+  html:
+    lightbox: true
+css: /styles.css
+---
+
+:::{layout-ncol=3}
+![Polycarb casing close up (after usage).](/images/dirt_case.jpg){group="machine-photos"}
+
+![Close up while testing motor wiring.](/images/electronics.png){group="machine-photos"}
+
+![View of inside of compost input system.](/images/funnel_view.jpg){group="machine-photos"}
+
+![Group Photo (left: Victor Nguyen, left middle: Cindy Nguyen, middle: Benjamin Sauer, right middle: Cindy Fan, right: Stella Ruebel)](/images/Group.png){group="machine-photos"}
+
+![Side profile view of extraction machine.](/images/side_view.jpg){group="machine-photos"}
+
+![Overall view of compost extraction machine.](/images/top_down.jpg){group="machine-photos"}
+:::
